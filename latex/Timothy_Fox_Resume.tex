@@ -117,10 +117,12 @@
 {\small\itshape LegalTech AI product startup. Hands-on engineer on a small core team.}\par\vspace{2pt}
 \begin{itemize}
   \item Scaled the platform from first prototype to large enterprise accounts processing \textbf{hundreds of terabytes} of legal data
+  \item Built data ingestion and ML enrichment pipelines on \textbf{Databricks} (PySpark, Delta Lake, MLflow) to process legal data at scale
+  \item Applied \textbf{reinforcement learning} to the transformer-based extraction models that construct the \textbf{GraphRAG} entity graph
   \item Built agentic \textbf{contract review and negotiation} platforms grounded in a \textbf{GraphRAG} entity-graph representation of contract details on \textbf{Neo4j}, with natural-language-to-Cypher tools, cutting hallucinations by \textbf{90\%} versus the previous conventional RAG system
   \item Evolved the product from traditional ML to \textbf{Agentic AI}: built multi-agent workflows in \textbf{LangGraph} with tool calling, memory, and human-in-the-loop review, grounded in RAG retrieval over \textbf{Milvus} and \textbf{Pinecone}
-  \item Fine-tuned \textbf{Phi-4, Gemma, and Llama} with QLoRA on a large domain-specific legal corpus, and aligned outputs using \textbf{RLHF} examples and human annotations
-  \item Built data ingestion and ML enrichment pipelines on \textbf{Databricks} (PySpark, Delta Lake, MLflow) to process legal data at scale
+  \item Led post-training of in-house \textbf{small language models (SLMs)} built on \textbf{Phi-4, Gemma, and Llama}: \textbf{QLoRA SFT} on a large legal corpus, then \textbf{DPO}
+  \item Ran \textbf{RLHF} on legal \textbf{SME} feedback: experts wrote prompts and grading rubrics and annotated outputs, as frontier labs do
   \item Exposed product tools and data to agents via \textbf{MCP} (Model Context Protocol) servers, and enabled cross-agent interoperability with \textbf{A2A}
   \item Deployed agents on \textbf{AWS Bedrock}, \textbf{Google ADK / Vertex AI}, and \textbf{Azure AI Foundry} to meet each client's cloud requirements, optimizing latency and cost
   \item Worked across the full stack: \textbf{React} UI, model serving infrastructure, LLM evaluation, and DevOps
@@ -250,10 +252,10 @@
 Hands-on AI/ML engineer and data scientist with 20+ years of writing production code, from Hadoop and Spark ML to today's agentic systems, for clients including Walmart, Macy's, Publix, and TD Bank.
 
 \vspace{5pt}
-At Scaia, built agentic contract review on a GraphRAG entity graph (Neo4j, LangGraph, fine-tuned Phi-4, Gemma, and Llama), cutting hallucinations by 90\% versus conventional RAG, on a LegalTech platform processing hundreds of terabytes of data.
+At Scaia, built agentic contract review on a GraphRAG entity graph (Neo4j, LangGraph, SLMs post-trained from Phi-4, Gemma, and Llama with QLoRA SFT, DPO, and RLHF), cutting hallucinations by 90\% versus conventional RAG, on a LegalTech platform processing hundreds of terabytes of data.
 
 \vspace{5pt}
-Work across the stack: RAG and GraphRAG, multi-agent systems with MCP and A2A, LLM fine-tuning and RLHF, Databricks data pipelines, and custom CUDA kernels, on AWS, Azure, and GCP.
+Work across the stack: RAG and GraphRAG, multi-agent systems with MCP and A2A, SLM post-training (QLoRA SFT, DPO, and RLHF on SME-written prompts and rubrics), Databricks data pipelines, and custom CUDA kernels, on AWS, Azure, and GCP.
 
 \vspace{5pt}
 Research collaboration with Wake Forest University School of Medicine applying deep learning and NLP to genomic expression of disease. Author of the LinkedIn Learning course \href{https://www.linkedin.com/learning/learning-python-for-data-science-with-tim-fox-and-elephant-scale}{``Learning Python for Data Science.''}
@@ -301,10 +303,14 @@ Available for contract-based engagements.
   \skill{Llama 4}\skill{Gemma}\skill{Phi-4}\skill{Mistral}
   \skill{Claude}\skill{GPT}\skill{Gemini}
   \skill{RAG}\skill{GraphRAG}\skill{Text-to-Cypher}\skill{Hybrid Search}\skill{Reranking}
-  \skill{QLoRA / PEFT}\skill{Structured Outputs}}
+  \skill{Structured Outputs}}
+\dashsep
+\skillgroup{SLM Post-Training}{%
+  \skill{QLoRA / PEFT}\skill{SFT}\skill{DPO}\skill{RLHF}
+  \skill{SME Annotation}\skill{Domain Adaptation}}
 \dashsep
 \skillgroup{AI/ML}{%
-  \skill{Generative AI}\skill{Deep Learning}\skill{PyTorch}
+  \skill{Generative AI}\skill{Deep Learning}\skill{Reinforcement Learning}\skill{PyTorch}
   \skill{TensorFlow}\skill{Hugging Face}\skill{Scikit-learn}
   \skill{Databricks ML}\skill{Spark ML}\skill{NLP}\skill{Embeddings}
   \skill{Computer Vision}\skill{OpenCV}}
