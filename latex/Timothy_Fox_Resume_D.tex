@@ -123,9 +123,10 @@
   \item Evolved the product from traditional ML to \textbf{Agentic AI}: built multi-agent workflows in \textbf{LangGraph} with tool calling, memory, and human-in-the-loop review, grounded in RAG retrieval over \textbf{Milvus} and \textbf{Pinecone}
   \item Led post-training of in-house \textbf{small language models (SLMs)} built on \textbf{Phi-4, Gemma, and Llama}: \textbf{QLoRA SFT} on a large legal corpus, then \textbf{DPO}
   \item Ran \textbf{RLHF} on legal \textbf{SME} feedback: experts wrote prompts and grading rubrics and annotated outputs, as frontier labs do
-  \item Exposed product tools and data to agents via \textbf{MCP} (Model Context Protocol) servers, and enabled cross-agent interoperability with \textbf{A2A}
+  \item Built the \textbf{agent and model evaluation} harness: SME-labeled golden sets, \textbf{LLM-as-judge} on SME rubrics, and \textbf{trajectory / tool-call} evals gating CI; benchmarked frontier models vs.\ our SLMs
+  \item Led AI-native development with \textbf{Claude Code}: built custom \textbf{Agent Skills}, \textbf{subagents}, and hooks for legal-domain workflows, backed by \textbf{MCP} servers over product tools and data (plus \textbf{A2A} interop)
   \item Deployed agents on \textbf{AWS Bedrock}, \textbf{Google ADK / Vertex AI}, and \textbf{Azure AI Foundry} to meet each client's cloud requirements, optimizing latency and cost
-  \item Worked across the full stack: \textbf{React} UI, model serving infrastructure, LLM evaluation, and DevOps
+  \item Full-stack work: \textbf{React} UI, model serving, and DevOps
 \end{itemize}
 \dashsep
 
@@ -255,7 +256,7 @@ Hands-on AI/ML engineer and data scientist with 20+ years of writing production 
 At Scaia, built agentic contract review on a GraphRAG entity graph (Neo4j, LangGraph, SLMs post-trained from Phi-4, Gemma, and Llama with QLoRA SFT, DPO, and RLHF), cutting hallucinations by 90\% versus conventional RAG, on a LegalTech platform processing hundreds of terabytes of data.
 
 \vspace{5pt}
-Work across the stack: RAG and GraphRAG, multi-agent systems with MCP and A2A, SLM post-training (QLoRA SFT, DPO, and RLHF on SME-written prompts and rubrics), Databricks data pipelines, and custom CUDA kernels, on AWS, Azure, and GCP.
+Work across the stack: RAG and GraphRAG, multi-agent systems with MCP and A2A, Claude Code Skills and subagents, agent and model evals, SLM post-training (QLoRA SFT, DPO, RLHF), Databricks pipelines, and CUDA kernels, on AWS, Azure, and GCP.
 
 \vspace{5pt}
 Research collaboration with Wake Forest University School of Medicine applying deep learning and NLP to genomic expression of disease. Author of the LinkedIn Learning course \href{https://www.linkedin.com/learning/learning-python-for-data-science-with-tim-fox-and-elephant-scale}{``Learning Python for Data Science.''}
@@ -297,7 +298,7 @@ Available for contract-based engagements.
   \skill{LangGraph}\skill{LangChain}\skill{MCP}\skill{A2A}
   \skill{Google ADK}\skill{Azure AI Foundry Agents}
   \skill{Bedrock Agents}\skill{Multi-Agent Systems}
-  \skill{Tool Calling}}
+  \skill{Tool Calling}\skill{Claude Code / Skills}}
 \dashsep
 \skillgroup{LLMs \& Retrieval}{%
   \skill{Llama 4}\skill{Gemma}\skill{Phi-4}\skill{Mistral}
@@ -305,6 +306,10 @@ Available for contract-based engagements.
   \skill{RAG}\skill{GraphRAG}\skill{Text-to-Cypher}\skill{Hybrid Search}\skill{Reranking}
   \skill{Structured Outputs}}
 \dashsep
+\skillgroup{Agent \& Model Evaluation}{%
+  \skill{LLM-as-Judge}\skill{Golden Datasets}\skill{Trajectory Evals}
+  \skill{CI Regression Gates}}
+
 \skillgroup{SLM Post-Training}{%
   \skill{QLoRA / PEFT}\skill{SFT}\skill{DPO}\skill{RLHF}
   \skill{SME Annotation}\skill{Domain Adaptation}}
